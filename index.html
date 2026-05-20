@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Code Platoon Final Assessment project requirements, presentation recording expectations, and submission instructions."
+  />
+  <title>Code Platoon Final Assessment Project Requirements</title>
+
+  <!-- Add your favicon.ico file to /assets/favicon.ico -->
+  <link rel="icon" href="assets/favicon.ico" />
+
+  <!-- Code Platoon body font guideline -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --action-orange: #FF600D;
+      --guardian-gray: #333333;
+      --command-green: #507737;
+      --cadet-blue: #003049;
+      --stealth-gray: #DAD9D9;
+      --tactical-teal: #3B7F82;
+      --page-bg: #ffffff;
+      --soft-bg: #f5f5f5;
+      --max-width: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--guardian-gray);
+      background: var(--page-bg);
+      font-family: "Open Sans", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: Tahoma, Verdana, sans-serif;
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--guardian-gray);
+      margin: 0 0 0.75rem;
+    }
+
+    h1 {
+      font-size: clamp(2.25rem, 5vw, 3rem);
+      max-width: 850px;
+    }
+
+    h2 {
+      font-size: clamp(1.6rem, 3vw, 2rem);
+      margin-top: 0;
+    }
+
+    h3 {
+      font-size: clamp(1.15rem, 2.2vw, 1.45rem);
+      color: var(--cadet-blue);
+    }
+
+    p {
+      margin: 0 0 1rem;
+    }
+
+    a {
+      color: var(--cadet-blue);
+      text-decoration-thickness: 2px;
+      text-underline-offset: 3px;
+    }
+
+    a:hover,
+    a:focus {
+      color: var(--action-orange);
+    }
+
+    ul,
+    ol {
+      margin: 0.25rem 0 0;
+      padding-left: 1.4rem;
+    }
+
+    li {
+      margin-bottom: 0.35rem;
+    }
+
+    code {
+      padding: 0.1rem 0.35rem;
+      border-radius: 3px;
+      background: #eeeeee;
+      font-size: 0.95em;
+    }
+
+    blockquote {
+      margin: 1rem 0 0;
+      padding: 1rem 1.25rem;
+      border-left: 5px solid var(--action-orange);
+      background: rgba(218, 217, 217, 0.35);
+      font-weight: 600;
+    }
+
+    .site-header {
+      border-bottom: 1px solid rgba(51, 51, 51, 0.12);
+      background: #ffffff;
+    }
+
+    .header-inner {
+      width: min(var(--max-width), calc(100% - 2rem));
+      margin: 0 auto;
+      padding: 1rem 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .logo {
+      display: block;
+      width: min(280px, 68vw);
+      height: auto;
+    }
+
+    .header-note {
+      color: var(--cadet-blue);
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-align: right;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--tactical-teal), var(--cadet-blue));
+      color: #ffffff;
+    }
+
+    .hero-inner {
+      width: min(var(--max-width), calc(100% - 2rem));
+      margin: 0 auto;
+      padding: clamp(3rem, 8vw, 5.5rem) 0;
+    }
+
+    .eyebrow {
+      margin-bottom: 0.75rem;
+      color: #ffffff;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      color: #ffffff;
+      margin-bottom: 1rem;
+    }
+
+    .hero-text {
+      max-width: 820px;
+      font-size: 1.1rem;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      margin-top: 1.75rem;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0.7rem 1.1rem;
+      border: 2px solid transparent;
+      border-radius: 0;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .button-primary {
+      color: #ffffff;
+      background: var(--action-orange);
+    }
+
+    .button-primary:hover,
+    .button-primary:focus {
+      color: #ffffff;
+      background: #d94f08;
+    }
+
+    .button-secondary {
+      color: #ffffff;
+      border-color: #ffffff;
+      background: transparent;
+    }
+
+    .button-secondary:hover,
+    .button-secondary:focus {
+      color: var(--cadet-blue);
+      background: #ffffff;
+    }
+
+    main {
+      width: min(var(--max-width), calc(100% - 2rem));
+      margin: 0 auto;
+      padding: 3rem 0 4rem;
+    }
+
+    .section {
+      padding: 2.5rem 0;
+      border-bottom: 2px solid rgba(80, 119, 55, 0.35);
+    }
+
+    .section:last-child {
+      border-bottom: none;
+    }
+
+    .section-intro {
+      max-width: 850px;
+      margin-bottom: 1.5rem;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.2rem;
+      margin-top: 1.5rem;
+    }
+
+    .card {
+      border: 2px solid var(--command-green);
+      background: rgba(218, 217, 217, 0.35);
+      padding: 1.35rem;
+    }
+
+    .card strong {
+      color: var(--cadet-blue);
+    }
+
+    .requirement-list {
+      display: grid;
+      gap: 1.2rem;
+      margin-top: 1.5rem;
+    }
+
+    .requirement {
+      padding: 1.4rem;
+      border-left: 7px solid var(--action-orange);
+      background: var(--soft-bg);
+    }
+
+    .requirement h3 {
+      margin-bottom: 0.5rem;
+    }
+
+    .numbered-outline {
+      counter-reset: outline;
+      display: grid;
+      gap: 1.2rem;
+      margin-top: 1.5rem;
+    }
+
+    .outline-item {
+      position: relative;
+      padding: 1.35rem 1.35rem 1.35rem 4.25rem;
+      border: 2px solid var(--command-green);
+    }
+
+    .outline-item::before {
+      counter-increment: outline;
+      content: counter(outline);
+      position: absolute;
+      left: 1.25rem;
+      top: 1.25rem;
+      width: 2rem;
+      height: 2rem;
+      display: grid;
+      place-items: center;
+      color: #ffffff;
+      background: var(--cadet-blue);
+      font-weight: 700;
+    }
+
+    .upload-options {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .callout {
+      padding: 1.5rem;
+      margin-top: 1.5rem;
+      border: 2px solid var(--command-green);
+      background: rgba(218, 217, 217, 0.35);
+    }
+
+    .callout-important {
+      border-color: var(--action-orange);
+      background: #fff6f0;
+    }
+
+    .footer {
+      background: var(--guardian-gray);
+      color: #ffffff;
+      padding: 2rem 0;
+    }
+
+    .footer-inner {
+      width: min(var(--max-width), calc(100% - 2rem));
+      margin: 0 auto;
+      font-size: 0.95rem;
+    }
+
+    .footer a {
+      color: #ffffff;
+    }
+
+    @media (max-width: 760px) {
+      body {
+        font-size: 16px;
+      }
+
+      .header-inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .header-note {
+        text-align: left;
+      }
+
+      .card-grid,
+      .upload-options {
+        grid-template-columns: 1fr;
+      }
+
+      .outline-item {
+        padding-left: 1.25rem;
+        padding-top: 4rem;
+      }
+    }
+
+    @media print {
+      .site-header,
+      .cta-row,
+      .footer {
+        display: none;
+      }
+
+      body {
+        color: #000000;
+        font-size: 12pt;
+      }
+
+      .hero {
+        background: #ffffff;
+        color: #000000;
+      }
+
+      .hero h1,
+      .eyebrow {
+        color: #000000;
+      }
+
+      main,
+      .hero-inner {
+        width: 100%;
+        padding: 0;
+      }
+
+      .section {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <img
+        class="logo"
+        src="assets/code-platoon-logo.png"
+        alt="Code Platoon logo"
+      />
+      <div class="header-note">Final Assessment</div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">Student Project Requirements</div>
+      <h1>Final Assessment Project Requirements</h1>
+      <p class="hero-text">
+        For your Final Assessment, you will build and present a full-stack application. Your project should demonstrate that you can plan, build, document, and explain a real application using the tools and patterns covered during the program.
+      </p>
+      <p class="hero-text">
+        Your project does <strong>not</strong> need to be perfect, but it should be complete, functional, and clear enough that another developer could understand what it does, how to run it, and how the major pieces work.
+      </p>
+      <div class="cta-row">
+        <a class="button button-primary" href="#complete-project-expectations">View Requirements</a>
+        <a class="button button-secondary" href="#final-submission">Final Submission</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="section" id="complete-project-expectations">
+      <h2>Complete Project Expectations</h2>
+      <p class="section-intro">
+        A complete Final Assessment project should include the following core pieces.
+      </p>
+
+      <div class="card-grid">
+        <article class="card">
+          <h3>Clear Directions &amp; Expectations</h3>
+          <p>Your project should have a clear purpose. Someone reviewing your project should be able to quickly understand:</p>
+          <ul>
+            <li>What your app does</li>
+            <li>Who the app is for</li>
+            <li>What problem it solves</li>
+            <li>How to run the project locally</li>
+            <li>How to use the main features of the app</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>React + Vite SPA</h3>
+          <p>Your front end should be built with <strong>React + Vite</strong>.</p>
+          <ul>
+            <li>Multiple components</li>
+            <li>Multiple views/pages</li>
+            <li>Client-side routing</li>
+            <li>Forms for creating and updating data</li>
+            <li>API calls to your Django back end</li>
+            <li>Clear loading/error handling where appropriate</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Django API Server</h3>
+          <p>Your back end should be built with <strong>Django</strong> and expose an API for your React front end.</p>
+          <ul>
+            <li>Models</li>
+            <li>Serializers</li>
+            <li>Views/ViewSets</li>
+            <li>URLs/routes</li>
+            <li>Authentication support</li>
+            <li>Database-backed resources</li>
+            <li>Clean API structure</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Docker Compose with Nginx</h3>
+          <p>Your project should include a <code>docker-compose.yml</code> setup that can run the full-stack app.</p>
+          <ul>
+            <li>React front end</li>
+            <li>Django back end</li>
+            <li>Database</li>
+            <li>Nginx serving/routing the full-stack application</li>
+          </ul>
+          <p>The goal is for someone to be able to clone your project and run it with Docker Compose.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="required-features">
+      <h2>Required Features</h2>
+      <p class="section-intro">
+        Your project must include the following major features.
+      </p>
+
+      <div class="requirement-list">
+        <article class="requirement">
+          <h3>Authentication</h3>
+          <p>Your application must include user authentication.</p>
+          <p>At minimum, users should be able to:</p>
+          <ul>
+            <li>Register or be created in the system</li>
+            <li>Log in</li>
+            <li>Log out</li>
+            <li>Access protected features only when authenticated</li>
+          </ul>
+          <p>Your app should clearly demonstrate which features require authentication.</p>
+        </article>
+
+        <article class="requirement">
+          <h3>Three Full CRUD Resources</h3>
+          <p>Your app must include at least <strong>3 full CRUD resources</strong>.</p>
+          <p>Full CRUD means users can create, read, update, and delete data.</p>
+          <p>For example, if you were building a recipe app, possible CRUD resources could be recipes, ingredients, and meal plans.</p>
+          <p>Each resource should have its own model/data structure and meaningful role in the application.</p>
+        </article>
+
+        <article class="requirement">
+          <h3>Third-Party API Integration</h3>
+          <p>Your app must use at least <strong>1 third-party API</strong>.</p>
+          <p>Examples could include:</p>
+          <ul>
+            <li>Weather API</li>
+            <li>Maps/location API</li>
+            <li>Movie/music/book API</li>
+            <li>Recipe API</li>
+            <li>Sports API</li>
+            <li>News API</li>
+            <li>Public government/open-data API</li>
+          </ul>
+          <p>Your third-party API should meaningfully support the purpose of your app. It should not feel randomly added just to satisfy the requirement.</p>
+        </article>
+
+        <article class="requirement">
+          <h3>LLM Integration</h3>
+          <p>Your app must include at least <strong>1 LLM integration</strong>. We recommend using <strong>Gemini</strong>.</p>
+          <p>Examples of reasonable LLM features:</p>
+          <ul>
+            <li>Generate recommendations</li>
+            <li>Summarize user-created data</li>
+            <li>Help users make decisions</li>
+            <li>Generate plans, descriptions, or suggestions</li>
+            <li>Explain information already stored in the app</li>
+          </ul>
+          <p>The LLM feature should be connected to the purpose of your application.</p>
+        </article>
+
+        <article class="requirement">
+          <h3>Rich Front-End Design</h3>
+          <p>Your app should look and feel like a complete product, not just a basic technical demo.</p>
+          <ul>
+            <li>A clear layout</li>
+            <li>Navigation</li>
+            <li>Consistent styling</li>
+            <li>Responsive design where appropriate</li>
+            <li>Good spacing and readability</li>
+            <li>Forms that are easy to use</li>
+            <li>Clear buttons/actions</li>
+            <li>Helpful user feedback after actions</li>
+          </ul>
+          <p>You do not need to be a professional designer, but your app should look intentional and usable.</p>
+        </article>
+
+        <article class="requirement">
+          <h3>Deployment</h3>
+          <p>Deployment is <strong>ideal but not required</strong>.</p>
+          <p>If you are able to deploy your project, that is strongly encouraged. However, a local Docker Compose setup is still acceptable as long as your documentation clearly explains how to run the project.</p>
+          <p>If deployed, include the deployment link in your submission.</p>
+        </article>
+
+        <article class="requirement">
+          <h3>Detailed Project Documentation</h3>
+          <p>Your GitHub repository must include a detailed <code>README.md</code>.</p>
+          <p>Your documentation should include:</p>
+          <ul>
+            <li>Project name</li>
+            <li>Project description</li>
+            <li>Tech stack</li>
+            <li>Features list</li>
+            <li>Installation instructions</li>
+            <li>Environment variable setup</li>
+            <li>Docker instructions</li>
+            <li>API information</li>
+            <li>Third-party API used</li>
+            <li>LLM integration explanation</li>
+            <li>Known issues or unfinished features</li>
+            <li>Future improvements</li>
+            <li>Screenshots, if helpful</li>
+          </ul>
+          <p>Your README should make it easy for an instructor to understand and run your project.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="presentation-recording-requirement">
+      <h2>Presentation Recording Requirement</h2>
+      <p>
+        You must record a video presentation of your Final Assessment project.
+      </p>
+      <p>
+        You do <strong>not</strong> need to present live unless otherwise instructed. Instead, you will record yourself walking through your project and explaining your work.
+      </p>
+      <p>Your video should clearly show:</p>
+      <ul>
+        <li>Your application running</li>
+        <li>The main features of your app</li>
+        <li>Your code/repository</li>
+        <li>Your explanation of the project</li>
+      </ul>
+    </section>
+
+    <section class="section" id="suggested-presentation-outline">
+      <h2>Suggested Presentation Outline</h2>
+      <p class="section-intro">
+        Use the following structure for your recording.
+      </p>
+
+      <div class="numbered-outline">
+        <article class="outline-item">
+          <h3>Introduction</h3>
+          <p>Briefly introduce your project.</p>
+          <ul>
+            <li>Project name</li>
+            <li>What the app does</li>
+            <li>Who the app is for</li>
+            <li>Why you chose this idea</li>
+          </ul>
+          <blockquote>
+            “My project is called Pantry Planner. It helps users track ingredients, create recipes, and use AI to suggest meals based on what they already have.”
+          </blockquote>
+        </article>
+
+        <article class="outline-item">
+          <h3>App Demo</h3>
+          <p>Walk through the application as a user.</p>
+          <ul>
+            <li>Login/authentication</li>
+            <li>Main dashboard or home page</li>
+            <li>The 3 CRUD resources</li>
+            <li>Creating new data</li>
+            <li>Editing existing data</li>
+            <li>Deleting data</li>
+            <li>Third-party API feature</li>
+            <li>LLM/AI feature</li>
+            <li>Any polished front-end design choices</li>
+          </ul>
+          <p>Do not just describe the features. Show them working.</p>
+        </article>
+
+        <article class="outline-item">
+          <h3>Technical Overview</h3>
+          <p>Briefly explain how your app is built.</p>
+          <ul>
+            <li>React + Vite front end</li>
+            <li>Django API back end</li>
+            <li>Database/models</li>
+            <li>Authentication approach</li>
+            <li>Docker Compose setup</li>
+            <li>Nginx, if used</li>
+            <li>Any important architectural decisions</li>
+          </ul>
+          <p>You do not need to explain every line of code. Focus on the big pieces and how they work together.</p>
+        </article>
+
+        <article class="outline-item">
+          <h3>Code Walkthrough</h3>
+          <p>Show your GitHub repository and point out important files.</p>
+          <ul>
+            <li>Front-end component structure</li>
+            <li>API service/helper files</li>
+            <li>Django models</li>
+            <li>Django serializers/views/routes</li>
+            <li>Authentication-related code</li>
+            <li>Docker Compose file</li>
+            <li>README documentation</li>
+          </ul>
+          <p>Focus on the code you are most proud of or the code that best demonstrates your understanding.</p>
+        </article>
+
+        <article class="outline-item">
+          <h3>Challenges and Problem Solving</h3>
+          <p>Briefly explain what was difficult and how you handled it.</p>
+          <ul>
+            <li>Authentication issues</li>
+            <li>API integration problems</li>
+            <li>Docker setup</li>
+            <li>Front-end state management</li>
+            <li>Database relationships</li>
+            <li>LLM prompt/response handling</li>
+            <li>Deployment problems</li>
+          </ul>
+          <p>This is a good place to show growth. We care about how you think through problems, not just whether everything went perfectly.</p>
+        </article>
+
+        <article class="outline-item">
+          <h3>Final Reflection</h3>
+          <p>End with a brief reflection.</p>
+          <ul>
+            <li>What you learned</li>
+            <li>What you would improve with more time</li>
+            <li>What features you would add next</li>
+            <li>Anything you are especially proud of</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="recording-and-uploading">
+      <h2>Recording and Uploading Your Presentation</h2>
+      <p>
+        After recording your presentation, upload the video somewhere that allows us to view it.
+      </p>
+
+      <div class="upload-options">
+        <article class="card">
+          <h3>Google Drive</h3>
+          <p>Upload the video to Google Drive, then share the file link.</p>
+          <p>Make sure the sharing permissions allow us to view it.</p>
+          <p><strong>Recommended setting:</strong> Anyone with the link can view.</p>
+        </article>
+
+        <article class="card">
+          <h3>YouTube</h3>
+          <p>Upload the video to YouTube.</p>
+          <p>You may set the video as <strong>Unlisted</strong> or <strong>Public</strong>.</p>
+          <p>Do <strong>not</strong> set it to private unless you specifically grant access to the required reviewers.</p>
+        </article>
+
+        <article class="card">
+          <h3>Loom</h3>
+          <p>You may record and share your presentation using Loom.</p>
+          <p>Make sure the link is viewable by others.</p>
+        </article>
+
+        <article class="card">
+          <h3>Zoom Recording</h3>
+          <p>You may record yourself presenting through Zoom, then upload the recording to Google Drive or another shareable location.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="final-submission">
+      <h2>Final Submission</h2>
+      <p>
+        You will submit your Final Assessment information through the form inside Launch Point.
+      </p>
+
+      <div class="callout">
+        <h3>Your submission will include:</h3>
+        <ul>
+          <li>Your name</li>
+          <li>Your GitHub repository URL</li>
+          <li>Your recorded presentation link</li>
+          <li>Your deployed Application URL (optional)</li>
+          <li>Any other requested information in the form</li>
+        </ul>
+      </div>
+
+      <div class="callout callout-important">
+        <h3>Follow-Up Communication</h3>
+        <p>
+          All follow-up communication about your Final Assessment will happen by email.
+        </p>
+        <p>
+          Please allow up to <strong>30 days</strong> for feedback and follow-up communication. We know you are eager to hear back, but we have many submissions to review and want to give each project the attention it deserves.
+        </p>
+        <p>
+          Make sure the email address you submit is accurate and one you check regularly.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p><strong>Code Platoon</strong> — Code Camp for Veterans &amp; Military Families</p>
+    </div>
+  </footer>
+</body>
+</html>

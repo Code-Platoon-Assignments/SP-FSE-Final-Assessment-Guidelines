@@ -1,0 +1,1 @@
+This Repo Contains the instructions for the SP-AI-FSE course at Code Platoon
